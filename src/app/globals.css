@@ -189,7 +189,7 @@ textarea:focus-visible {
 .footer-wordmark {
   flex: none;
   font-family: var(--font-display);
-  font-size: 20px;
+  font-size: 24px;
   letter-spacing: 0.08em;
   line-height: 1;
 }
@@ -1203,7 +1203,7 @@ a.social-card:hover {
 .footer-wordmark {
   color: var(--foreground);
   font-family: var(--font-display);
-  font-size: 20px;
+  font-size: 22px;
 }
 
 .site-footer > a:last-child {
@@ -1252,7 +1252,7 @@ a.social-card:hover {
   }
 
   .wordmark {
-    font-size: 21px;
+    font-size: 23px;
   }
 
   .desktop-nav {
@@ -1560,7 +1560,7 @@ a.social-card:hover {
   }
 
   .footer-wordmark {
-    font-size: 18px;
+    font-size: 20px;
   }
 }
 
