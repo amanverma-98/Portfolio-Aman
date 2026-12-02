@@ -102,16 +102,23 @@ describe("static portfolio export", () => {
     assert.ok(existsSync(new URL("../assets/Resume-Aman.pdf", import.meta.url)));
     assert.ok(existsSync(new URL("../out/assets/Resume-Aman.pdf", import.meta.url)));
     assert.ok(existsSync(new URL("../out/assets/Resume-Aman.webp", import.meta.url)));
-    assert.match(html, /\/Portfolio-Aman\/assets\/Resume-Aman\.webp/);
-    assert.match(html, /href="\/Portfolio-Aman\/assets\/Resume-Aman\.pdf"/);
+    assert.match(html, /src="\/assets\/Resume-Aman\.webp"/);
+    assert.match(html, /href="\/assets\/Resume-Aman\.pdf"/);
   });
 
   it("exports the optimized hero portrait", () => {
     assert.ok(existsSync(new URL("../assets/profilepic.jpeg", import.meta.url)));
     assert.ok(existsSync(new URL("../out/assets/Aman-Verma.webp", import.meta.url)));
     assert.ok(existsSync(new URL("../out/assets/profilepic.jpeg", import.meta.url)));
-    assert.match(html, /\/Portfolio-Aman\/assets\/Aman-Verma\.webp/);
+    assert.match(html, /src="\/assets\/Aman-Verma\.webp"/);
     assert.match(html, /Aman Verma presenting at an event/);
+  });
+
+  it("includes the custom domain in the static export", () => {
+    assert.equal(
+      readFileSync(new URL("../out/CNAME", import.meta.url), "utf8").trim(),
+      "amanbuilds.dev",
+    );
   });
 
   it("includes the Medium and X profiles in writing and contact", () => {

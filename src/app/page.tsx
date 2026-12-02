@@ -307,7 +307,7 @@ export default function Home() {
                   height={1200}
                   priority
                   sizes="(max-width: 680px) 72vw, (max-width: 900px) 31vw, 350px"
-                  src="/Portfolio-Aman/assets/Aman-Verma.webp"
+                  src="/assets/Aman-Verma.webp"
                   width={1070}
                 />
               </figure>
@@ -443,17 +443,17 @@ export default function Home() {
           </Reveal>
           <div className="resume-preview">
             <Image
-              src="/Portfolio-Aman/assets/Resume-Aman.webp"
+              src="/assets/Resume-Aman.webp"
               alt="Aman Verma one-page résumé"
               width={1347}
               height={1743}
             />
           </div>
           <div className="section-cta resume-actions">
-            <a className="text-link" href="/Portfolio-Aman/assets/Resume-Aman.pdf" target="_blank" rel="noreferrer">
+            <a className="text-link" href="/assets/Resume-Aman.pdf" target="_blank" rel="noreferrer">
               Open résumé <ExternalLink size={15} aria-hidden="true" />
             </a>
-            <a className="text-link" href="/Portfolio-Aman/assets/Resume-Aman.pdf" download>
+            <a className="text-link" href="/assets/Resume-Aman.pdf" download>
               Download PDF <ArrowDownToLine size={15} aria-hidden="true" />
             </a>
           </div>

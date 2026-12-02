@@ -22,12 +22,12 @@ export const metadata: Metadata = {
   title: "Aman Verma | AI Engineer",
   description:
     "Portfolio of Aman Verma — AI/ML project work across language models, retrieval, agentic systems, speech, and machine learning.",
-  metadataBase: new URL("https://amanverma-98.github.io/Portfolio-Aman/"),
+  metadataBase: new URL("https://amanbuilds.dev/"),
   openGraph: {
     title: "Aman Verma | AI & ML Engineer",
     description:
       "Building practical AI systems across language, retrieval, agents, speech, and machine learning.",
-    url: "https://amanverma-98.github.io/Portfolio-Aman/",
+    url: "https://amanbuilds.dev/",
     siteName: "Aman Verma",
     type: "website",
   },

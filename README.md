@@ -40,7 +40,7 @@ npm ci
 npm run dev
 ```
 
-Open [http://localhost:3000/Portfolio-Aman/](http://localhost:3000/Portfolio-Aman/).
+Open [http://localhost:3000/](http://localhost:3000/).
 
 ## Validate and build
 
@@ -58,16 +58,16 @@ site is written to `out/`.
 The workflow in `.github/workflows/deploy.yml` runs on pushes to `main` and can
 also be started manually from the Actions tab. It installs dependencies, runs
 linting and type-checking, builds the static site through `npm test`, and
-deploys the `out/` directory.
+deploys the `out/` directory. `public/CNAME` ensures the custom domain is
+included in that export.
 
-1. Keep the repository name as `Portfolio-Aman`, or change `basePath` in
-   `next.config.ts` to match the repository name.
-2. In GitHub, open **Settings → Pages** and set the deployment source to
+1. In GitHub, open **Settings → Pages** and set the deployment source to
    **GitHub Actions**.
+2. Set the custom domain to `amanbuilds.dev` and confirm its DNS records point
+   to GitHub Pages.
 3. Push to `main` and follow the workflow in the Actions tab.
 
-With the repository named `Portfolio-Aman`, the site is published at
-[amanverma-98.github.io/Portfolio-Aman](https://amanverma-98.github.io/Portfolio-Aman/).
+The site is published at [amanbuilds.dev](https://amanbuilds.dev/).
 
 ## Assets
 
