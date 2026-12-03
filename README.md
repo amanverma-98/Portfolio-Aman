@@ -11,7 +11,7 @@ and résumé in a responsive, single-page website.
 At the Machine Learning Centre of Excellence (MLCoE), I'm building Recruit.AI,
 an agentic recruitment and assessment platform. My work spans machine learning,
 deep learning, NLP, generative AI, and agentic systems. Away from projects,
-I'm usually solving LeetCode problems (500+), exploring research papers, or
+I'm usually solving LeetCode problems (600+), exploring research papers, or
 following cricket, especially Virat Kohli and RCB. I'm pursuing a B.Tech. in
 Computer Science Engineering (AI/ML); the site also highlights an 8.87 CGPA
 and five hackathon honors.

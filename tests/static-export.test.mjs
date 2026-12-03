@@ -191,6 +191,8 @@ describe("static portfolio export", () => {
     assert.match(html, /experiences like VisionX, HackForge, and a few others/);
     assert.match(html, /I&#x27;ve led our team in hackathons/);
     assert.match(html, /Outside of projects, I&#x27;m usually grinding LeetCode/);
+    assert.match(html, /600\+ problems · LeetCode/);
+    assert.match(html, /<strong>600\+<\/strong><span>LEETCODE PROBLEMS SOLVED<\/span>/);
     assert.match(html, /makes a difference when someone depends on it/);
     assert.doesNotMatch(html, /AI Engineer who enjoys building AI systems beyond/);
 

@@ -182,9 +182,9 @@ const achievements = [
     photo: "HackIndia-NITDelhi.jpeg",
   },
   {
-    title: "500+ problems · LeetCode",
+    title: "600+ problems · LeetCode",
     description:
-      "Solved 500+ problems on LeetCode, alongside competitive-programming practice in data structures and algorithms.",
+      "Solved 600+ problems on LeetCode, alongside competitive-programming practice in data structures and algorithms.",
     photo: "LeetCode.png",
   },
 ];
@@ -357,7 +357,7 @@ export default function Home() {
                 our team in hackathons.
               </p>
               <p className="about-prose">
-                Outside of projects, I&apos;m usually grinding LeetCode (500+
+                Outside of projects, I&apos;m usually grinding LeetCode (600+
                 problems), exploring research papers, or experimenting with
                 ideas that randomly cross my mind. I enjoy writing occasionally
                 too, mostly to understand things better and make sense of what
@@ -381,7 +381,7 @@ export default function Home() {
               </p>
               <p className="about-prose">
                 Apart from cricket, I&apos;m into AI/ML, grinding LeetCode
-                (500+ problems), exploring research papers, and experimenting
+                (600+ problems), exploring research papers, and experimenting
                 with random ideas that sometimes turn into actual projects. I
                 also enjoy writing occasionally, mostly to make sense of
                 what&apos;s going on inside my head. And if I&apos;m not doing
@@ -396,7 +396,7 @@ export default function Home() {
               <span>CGPA</span>
             </div>
             <div className="stat-cell">
-              <strong>500+</strong>
+              <strong>600+</strong>
               <span>LEETCODE PROBLEMS SOLVED</span>
             </div>
             <div className="stat-cell">
