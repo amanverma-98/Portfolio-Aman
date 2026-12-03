@@ -45,7 +45,7 @@ describe("static portfolio export", () => {
     assert.match(html, /Our team placed runner-up among 200\+ participants/);
     assert.match(html, /competing among 25\+ teams from 6 states/);
     assert.match(html, /Guided my team to the Best Innovation award/);
-    assert.match(html, /Led the team that built an agentic SaaS platform/);
+    assert.match(html, /Team OMEGA built an agentic SaaS platform/);
     assert.match(html, /My team placed in the top five among 1,500 teams/);
     assert.doesNotMatch(html, /As team leader/);
     assert.doesNotMatch(html, /\b9\.07\b/);
@@ -112,6 +112,30 @@ describe("static portfolio export", () => {
     assert.ok(existsSync(new URL("../out/assets/profilepic.jpeg", import.meta.url)));
     assert.match(html, /src="\/assets\/Aman-Verma\.webp"/);
     assert.match(html, /Aman Verma presenting at an event/);
+  });
+
+  it("exports the award photos for the flip cards", () => {
+    const awardPhotos = [
+      "AgenticPremierLeague.jpg",
+      "AlgoNex.jpeg",
+      "GeeksforGeeks.jpeg",
+      "HackForge.JPG",
+      "HackIndia-NITDelhi.jpeg",
+      "LeetCode.png",
+    ];
+
+    for (const photo of awardPhotos) {
+      assert.ok(existsSync(new URL(`../out/assets/${photo}`, import.meta.url)));
+      assert.match(html, new RegExp(`/assets/${photo.replace(".", "\\.")}`));
+    }
+
+    assert.match(html, /class="receipt-flip-card"/);
+    assert.match(html, /role="button"/);
+  });
+
+  it("links to the LeetCode profile", () => {
+    assert.match(html, /href="https:\/\/leetcode\.com\/u\/coder_aman_18\/"/);
+    assert.match(html, /<strong>LeetCode<\/strong>/);
   });
 
   it("includes the custom domain in the static export", () => {

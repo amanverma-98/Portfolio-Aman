@@ -11,9 +11,9 @@ import {
   Code2,
   ExternalLink,
   Mail,
-  Trophy,
   X as XIcon,
 } from "lucide-react";
+import AchievementFlipCard from "@/components/AchievementFlipCard";
 import Header from "@/components/Header";
 import { GithubMark, InstagramMark, LinkedInMark } from "@/components/BrandIcons";
 import ContactForm from "@/components/ContactForm";
@@ -155,31 +155,37 @@ const achievements = [
     title: "Runner-up · GeeksforGeeks",
     description:
       "Led my team to runner-up at a national-level hackathon co-powered by GeeksforGeeks, competing against 500+ participants.",
+    photo: "GeeksforGeeks.jpeg",
   },
   {
     title: "Runner-up · HackForge",
     description:
       "Our team placed runner-up among 200+ participants at CodeHive's HackForge, hosted at Thoughtworks Technologies, Noida.",
+    photo: "HackForge.JPG",
   },
   {
     title: "Best Innovation · AlgoNex 1.0",
     description:
       "Guided my team to the Best Innovation award at AlgoNex 1.0 at Maya Devi University, Dehradun, competing among 25+ teams from 6 states.",
+    photo: "AlgoNex.jpeg",
   },
   {
     title: "Rank 4 · Agentic Premier League",
     description:
-      "Led the team that built an agentic SaaS platform for rental payments and property records at a GDG Lucknow hackathon with 150+ teams.",
+      "Team OMEGA built an agentic SaaS platform for rental payments and property records, finishing 4th among 150+ teams at GDG Lucknow's Agentic Premier League.",
+    photo: "AgenticPremierLeague.jpg",
   },
   {
     title: "Top 5 · HackIndia-NIT Delhi",
     description:
       "My team placed in the top five among 1,500 teams at NIT Delhi's social-impact-focused hackathon.",
+    photo: "HackIndia-NITDelhi.jpeg",
   },
   {
     title: "500+ problems · LeetCode",
     description:
       "Solved 500+ problems on LeetCode, alongside competitive-programming practice in data structures and algorithms.",
+    photo: "LeetCode.png",
   },
 ];
 
@@ -576,11 +582,12 @@ export default function Home() {
             </Reveal>
             <div className="receipts-grid">
               {achievements.map((achievement) => (
-                <article className="receipt-card" key={achievement.title}>
-                  <Trophy aria-hidden="true" size={17} />
-                  <h3>{achievement.title}</h3>
-                  <p>{achievement.description}</p>
-                </article>
+                <AchievementFlipCard
+                  description={achievement.description}
+                  key={achievement.title}
+                  photo={`/assets/${achievement.photo}`}
+                  title={achievement.title}
+                />
               ))}
             </div>
           </div>
@@ -630,6 +637,12 @@ export default function Home() {
                   label="Instagram"
                   handle="amanverma._18"
                   icon={Camera}
+                />
+                <SocialCard
+                  href="https://leetcode.com/u/coder_aman_18/"
+                  label="LeetCode"
+                  handle="coder_aman_18"
+                  icon={Code2}
                 />
                 <SocialCard
                   href="https://mail.google.com/mail/?view=cm&fs=1&to=amanverma3789@gmail.com"

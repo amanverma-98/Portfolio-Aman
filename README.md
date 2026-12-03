@@ -71,16 +71,15 @@ The site is published at [amanbuilds.dev](https://amanbuilds.dev/).
 
 ## Assets
 
-Original résumé and profile-photo files are in `assets/`. Their served copies,
-along with optimized image previews, are in `public/assets/`. The public copies
-are used by the static export.
+Original résumé, profile-photo, award, and LeetCode images are in `assets/`.
+Site-ready copies are in `public/assets/` and are included in the static export.
 
 ## Project structure
 
 ```text
 .
 ├── .github/workflows/  GitHub Pages deployment
-├── assets/             Original résumé and profile photo
+├── assets/             Original résumé, profile, and achievement photos
 ├── public/assets/      Assets served by the site
 ├── src/
 │   ├── app/            Portfolio page, styles, and layout
