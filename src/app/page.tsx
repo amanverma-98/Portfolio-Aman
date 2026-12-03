@@ -166,7 +166,7 @@ const achievements = [
   {
     title: "Best Innovation · AlgoNex 1.0",
     description:
-      "Guided my team to the Best Innovation award at AlgoNex 1.0 at Maya Devi University, Dehradun, competing among 25+ teams from 6 states.",
+      "Guided my team to the Best Innovation award at AlgoNex 1.0 at Maya Devi University, Dehradun, competing among 250+ teams from 6 states.",
     photo: "AlgoNex.jpeg",
   },
   {
