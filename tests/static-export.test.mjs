@@ -43,7 +43,7 @@ describe("static portfolio export", () => {
     assert.match(html, /AlgoNex 1\.0/);
     assert.match(html, /Led my team to runner-up at a national-level hackathon/);
     assert.match(html, /Our team placed runner-up among 200\+ participants/);
-    assert.match(html, /competing among 25\+ teams from 6 states/);
+    assert.match(html, /competing among 250\+ teams from 6 states/);
     assert.match(html, /Guided my team to the Best Innovation award/);
     assert.match(html, /Team OMEGA built an agentic SaaS platform/);
     assert.match(html, /My team placed in the top five among 1,500 teams/);
